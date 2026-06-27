@@ -1,0 +1,50 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------< com.example:orders-jakarta-springkafka >---------------
+[INFO] Building orders-jakarta-springkafka 1.0.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ orders-jakarta-springkafka ---
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ orders-jakarta-springkafka ---
+[INFO] Copying 3 resources from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ orders-jakarta-springkafka ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 23 source files with javac [debug target 17] to target/classes
+[WARNING] system modules path not set in conjunction with -source 17
+[INFO] /workspace/src/main/java/com/example/springkafka/SpringBeanBridge.java: /workspace/src/main/java/com/example/springkafka/SpringBeanBridge.java uses unchecked or unsafe operations.
+[INFO] /workspace/src/main/java/com/example/springkafka/SpringBeanBridge.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ orders-jakarta-springkafka ---
+[INFO] skip non existing resourceDirectory /workspace/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ orders-jakarta-springkafka ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ orders-jakarta-springkafka ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- war:3.4.0:war (default-war) @ orders-jakarta-springkafka ---
+[INFO] Packaging webapp
+[INFO] Assembling webapp [orders-jakarta-springkafka] in [/workspace/target/orders-jakarta-springkafka]
+[INFO] Processing war project
+[INFO] Building war: /workspace/target/orders-jakarta-springkafka.war
+[INFO] 
+[INFO] --- payara-micro:2.4:bundle (default) @ orders-jakarta-springkafka ---
+[INFO] Configured Artifact: fish.payara.extras:payara-micro:6.2024.11:jar
+[INFO] Unpacking /root/.m2/repository/fish/payara/extras/payara-micro/6.2024.11/payara-micro-6.2024.11.jar to /workspace/target/extracted-payaramicro with includes "" and excludes ""
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 0 resource
+[INFO] Using 'UTF-8' encoding to copy filtered resources.
+[INFO] Copying 0 resource
+[INFO] Copying application file [/workspace/target/orders-jakarta-springkafka.war] to [/workspace/target/extracted-payaramicro/MICRO-INF/deploy/ROOT.war]
+[INFO] Updated timestamp of deployment file [/workspace/target/extracted-payaramicro/MICRO-INF/deploy/ROOT.war]
+[INFO] Building jar: /workspace/target/orders-jakarta-springkafka-microbundle.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  04:34 min
+[INFO] Finished at: 2026-06-25T14:15:31Z
+[INFO] ------------------------------------------------------------------------
